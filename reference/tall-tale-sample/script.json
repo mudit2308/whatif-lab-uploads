@@ -1,0 +1,32 @@
+{
+  "title": "Your mom's voice works like a hug",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.2,
+  "outro": 0.4,
+  "gap": 0.14,
+  "music": "bounce",
+  "sources": [
+    "Seltzer, Ziegler & Pollak (2010), Proceedings of the Royal Society B: girls aged 7-12 did a surprise speech and math problems in front of strangers (Trier Social Stress Test); afterwards one third were comforted in person by their mothers, one third got a phone call from mom, one third watched an emotionally neutral video. In-person and phone comfort gave similar drops in salivary cortisol and rises in urinary oxytocin; the video group did not. (UW-Madison news release 'For comfort, mom's voice works as well as a hug', May 11, 2010)",
+    "Seltzer, Prososki, Ziegler & Pollak (2012), Evolution and Human Behavior, 'Instant messages vs. speech: hormones and why we still need to hear each other': girls who instant messaged their mothers after the same stress task did not release oxytocin and had cortisol as high as girls with no contact (PMC3277914; Science News, 'Moms talk, daughters' hormones listen')"
+  ],
+  "lines": [
+    { "text": "Your mom's voice can calm you down as much as her hug." },
+    { "text": "But one way of talking to her does almost nothing." },
+    { "text": "See, scientists in Wisconsin" },
+    { "text": "gave girls aged seven to twelve a surprise speech,", "caps": "gave | girls | aged | 7 to 12 | a surprise | speech," },
+    { "text": "and math problems, in front of strangers." },
+    { "text": "Their stress shot through the roof." },
+    { "text": "Then, some got a hug from mom," },
+    { "text": "some got a phone call," },
+    { "text": "and some just watched a movie." },
+    { "text": "The hug and the call worked almost the same." },
+    { "text": "Stress dropped, and the bonding hormone, oxytocin, went up." },
+    { "text": "The movie did nothing." },
+    { "text": "Then, a second study tried texting." },
+    { "text": "Girls who only texted mom" },
+    { "text": "stayed as stressed as girls who got no help at all." },
+    { "text": "So next time you type, I'm fine,", "caps": "So next | time | you type, | I'm fine," },
+    { "text": "just call her. Because,", "gap": 0.05 }
+  ]
+}
